@@ -1,0 +1,20 @@
+{
+    "add-item-add-button": "添加",
+    "add-item-input-placeholder": "新的列表项",
+    "app-title": "打包清单",
+    "delete-item-button": "删除",
+    "menu-item-translation-methods": "翻译方法",
+    "send-via-email": "通过邮件发送",
+    "share-button": "分享",
+    "this_is_a_key": "这是一个键",
+    "this_is_a_key_with_params": "这是带参数的键 {key} {key2}",
+    "this_is_a_key_with_tags": "这是带标签的键 <b>粗体</b> <b><i>{key}</i></b>",
+    "free-shipping": "美国境内免费送货",
+    "home": "首页",
+    "about": "关于我们",
+    "products": "产品",
+    "contact": "联系我们",
+    "store-locator": "门店定位",
+    "wholesale": "批发",
+    "my-account": "我的账户"
+}
